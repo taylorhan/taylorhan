@@ -15,7 +15,7 @@ TAYCO is a one-person company with a partner network. AI agents now cover projec
 | Engineers | Claude Code · Codex · Cursor · Orca in parallel | ~30 tasks a day handed to parallel agents; 28 branches merged the next day |
 | Quality assurance and code review | Automated tests + AI review | ~10k test cases on Stellog, 776 tests on Bump Guys |
 | Art & video | Generation + human curation | Bump Guys: 3,874 AI images, 545 videos, 399 store assets |
-| Localization | AI translation + review loop | Stellog in 13 languages, games in 5–21 |
+| Localization | AI translation + review loop | Stellog in 13 languages, Bump Guys in 9 |
 | Social media | SNS bot | Daily posts; Bump Guys is active on 12 platforms |
 | Performance marketing | Rule server + daily Claude analysis | 3 weeks hands-off: 49 ad changes, 41 creatives. ad cost per sign-up in Korea ₩1,903 (target ₩2,000) |
 | Release operations | Automatic promotion from staging to production | Stellog global launch cut over in 15 min, 0 verification issues |
@@ -26,7 +26,7 @@ TAYCO is a one-person company with a partner network. AI agents now cover projec
 
 <a href="https://store.steampowered.com/app/5658670/"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5658670/10c116d51532afcfcca5a5b6004aeec96d0b5d05/header.jpg" alt="Bump Guys: King Donut Party on Steam" width="460"></a>
 
-- **Bump Guys: King Donut Party** — a physics-based online party action game for PC. Players read where rivals will dodge, then dash to knock them off shrinking dessert islands. The Steam page went live 30 days after the first commit. Coming to Steam on March 31, 2027, in 9 languages; the free web demo is playable now on [TAYCO GAMES](https://games.tayco.kr/bump-guys). Server authority with client prediction cut latency in Korea from 180–680 ms to 6–8 ms. [Steam](https://store.steampowered.com/app/5658670/) · [Web demo](https://games.tayco.kr/bump-guys)
+- **Bump Guys: King Donut Party** — a physics-based online party action game for PC. Players read where rivals will dodge, then dash to knock them off shrinking dessert islands. The Steam page went live 30 days after the first commit. Coming to Steam on March 31, 2027, in 9 languages; the free web demo is playable now on [TAYCO GAMES](https://games.tayco.kr/bump-guys). Found that players in Korea were landing in game rooms in the US, moved the rooms to Asia and cut round-trip latency from 180–680 ms to 6–8 ms; client-side prediction keeps controls instant. [Steam](https://store.steampowered.com/app/5658670/) · [Web demo](https://games.tayco.kr/bump-guys)
 - **Go, Rany!** — 2D pixel-art runner (Unity). Live on Google Play, the App Store and as a Toss mini app, in 5 languages. Economy rebuilt with Python simulations and auto-play bots. [Google Play](https://play.google.com/store/apps/details?id=com.tayco.gorany) · [App Store](https://apps.apple.com/kr/app/id6746875967)
 - **Roblox ×3** (Nov–Dec 2026) — [Lucky Rune TD](https://www.roblox.com/games/114811671713237) (Roblox original, 93 commits in 4 days), [Jingle Jump](https://www.roblox.com/games/134406123244535) (a 3D remake of the [web version](https://jingle-jump.tayco.kr/), with an automatic map solver and playtest bots; public since Dec 9, 2026), [Bump Guys for Roblox](https://www.roblox.com/games/109511146201115) (the PC game's JavaScript code moved to Luau with AI and checked tick by tick against the original; public since Dec 8, 2026).
 - **Web games** on [TAYCO GAMES](https://games.tayco.kr): Jingle Jump, League of Snow and Snow Squad, free in the browser.
@@ -72,7 +72,7 @@ ViroCat (social media marketing agent) · LiveTranslate Overlay (real-time subti
 
 ## 🎓 Background
 
-Studied Computer Science at the Georgia Institute of Technology (2009–2010; left to enlist) · NCSOFT (game client) · CATCH IT PLAY (global developer → global product manager → growth manager) · MUST GAMES (project development manager) · Patent holder (location-based messaging, KR 10-2774290) · Ran UNITHON (IT community hackathon) · Co-organized 인디게임 오락실
+Studied Computer Science at the Georgia Institute of Technology, 2009–2010 · NCSOFT (game client) · CATCH IT PLAY (global developer → global product manager → growth manager) · MUST GAMES (project development manager) · Patent holder (location-based messaging, KR 10-2774290) · Ran UNITHON (IT community hackathon) · Co-organized 인디게임 오락실
 
 ## 📫 Contact
 
