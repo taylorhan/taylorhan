@@ -72,7 +72,7 @@ TAYCO is a product studio where industry experts and AI agents run IT consulting
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://stellog.tayco.kr"><img src="https://www.tayco.kr/work/stellog.webp" alt="Stellog" width="100%"></a><br><b>Stellog</b><br><sub>AI astrology reports · mind-care journal · 13 languages</sub><br>Global launch in October 2026. A test of 8 models cut cost per report from $0.36 to $0.28 and raised the quality score from 4.4 to 7.0.<br><sub><a href="https://stellog.tayco.kr">Visit</a></sub></td>
+<td width="33%" valign="top"><a href="https://stellog.tayco.kr"><img src="https://www.tayco.kr/work/stellog.webp" alt="Stellog" width="100%"></a><br><b>Stellog</b><br><sub>AI astrology reports · mind-care journal · 13 languages</sub><br>Global launch in October 2026. After a blind comparison of report models, the switch raised the quality score from 5.5 to 7.3 and cut cost per report by 18–26%.<br><sub><a href="https://stellog.tayco.kr">Visit</a></sub></td>
 <td width="33%" valign="top"><a href="https://chingu.tayco.kr/"><img src="https://www.tayco.kr/work/chingu.webp" alt="CHINGU" width="100%"></a><br><b>CHINGU</b><br><sub>Travel concierge · 5 languages</sub><br>Restaurant phone reservations for visitors to Korea, with a chat assistant that answers from a curated knowledge base.<br><sub><a href="https://chingu.tayco.kr/">Visit</a></sub></td>
 <td width="33%" valign="top"><a href="https://daycine.web.app"><img src="https://www.tayco.kr/work/daycine.webp" alt="DayCine" width="100%"></a><br><b>DayCine</b><br><sub>AI short-form video · Web</sub><br>Upload photos and videos; AI picks the best shots and edits a one-minute short with captions and music.<br><sub><a href="https://daycine.web.app">Visit</a></sub></td>
 </tr>
