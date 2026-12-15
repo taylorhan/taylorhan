@@ -72,7 +72,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://stellog.tayco.kr"><img src="https://www.tayco.kr/work/stellog.webp" alt="스텔로그" width="100%"></a><br><b>스텔로그</b><br><sub>AI 점성술 리포트 · 마음케어 일기 · 13개 언어</sub><br>2026년 10월 글로벌 출시. 리포트 생성 모델을 블라인드로 비교해 바꾼 뒤, 품질 점수를 5.5에서 7.3으로 올리고 리포트 1건 비용을 18~26% 낮췄습니다.<br><sub><a href="https://stellog.tayco.kr">서비스 보기</a></sub></td>
+<td width="33%" valign="top"><a href="https://stellog.tayco.kr"><img src="https://www.tayco.kr/work/stellog.webp" alt="스텔로그" width="100%"></a><br><b>스텔로그</b><br><sub>AI 점성술 리포트 · 마음케어 일기 · 13개 언어</sub><br>2026년 10월 글로벌 출시. 리포트 생성 모델을 블라인드로 비교해 바꾼 뒤, 리포트 1건 비용을 18~26% 낮췄습니다.<br><sub><a href="https://stellog.tayco.kr">서비스 보기</a></sub></td>
 <td width="33%" valign="top"><a href="https://chingu.tayco.kr/"><img src="https://www.tayco.kr/work/chingu.webp" alt="CHINGU" width="100%"></a><br><b>CHINGU</b><br><sub>여행 컨시어지 · 5개 언어</sub><br>한국을 찾는 외국인 여행자를 위한 식당 전화 예약과, 정리된 자료로 답하는 채팅 도우미.<br><sub><a href="https://chingu.tayco.kr/">서비스 보기</a></sub></td>
 <td width="33%" valign="top"><a href="https://daycine.web.app"><img src="https://www.tayco.kr/work/daycine.webp" alt="DayCine" width="100%"></a><br><b>DayCine</b><br><sub>AI 숏폼 영상 · 웹</sub><br>사진과 영상을 올리면 AI가 베스트 컷을 골라 자막과 음악을 입힌 1분 숏폼으로 만듭니다.<br><sub><a href="https://daycine.web.app">서비스 보기</a></sub></td>
 </tr>
@@ -87,7 +87,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://sak.kr"><img src="https://www.tayco.kr/work/sak.webp" alt="사크" width="100%"></a><br><b>사크</b><br><sub>공동 창업 · 체험단 · 협찬 매칭</sub><br>동네 가게 사장님과 크리에이터를 지도 위에서 바로 연결합니다. 모집 기간 없이 찾고 바로 대화합니다.<br><sub><a href="https://sak.kr">sak.kr</a></sub></td>
+<td width="33%" valign="top"><a href="https://sak.kr"><img src="https://www.tayco.kr/work/sak.webp" alt="사크" width="100%"></a><br><b>사크</b><br><sub>체험단 · 협찬 매칭</sub><br>동네 가게 사장님과 크리에이터를 지도 위에서 바로 연결합니다. 모집 기간 없이 찾고 바로 대화합니다.<br><sub><a href="https://sak.kr">sak.kr</a></sub></td>
 <td width="33%" valign="top"><a href="https://www.tayco.kr/work/virocat"><img src="https://www.tayco.kr/work/virocat.webp" alt="ViroCat" width="100%"></a><br><b>ViroCat</b><br><sub>소셜 미디어 성장 에이전트</sub><br>소셜 콘텐츠를 만들고, 검수하고, 발행하고, 모니터링하고, 성과를 분석하는 AI 에이전트.</td>
 <td width="33%" valign="top"><a href="https://www.tayco.kr/work/livetranslate-overlay"><img src="https://www.tayco.kr/work/livetranslate-overlay.webp" alt="LiveTranslate Overlay" width="100%"></a><br><b>LiveTranslate Overlay</b><br><sub>실시간 음성 번역 · Windows</sub><br>게임과 화상회의 음성을 실시간으로 인식해 번역 자막을 화면 위에 띄웁니다.</td>
 </tr>
