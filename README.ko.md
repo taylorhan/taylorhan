@@ -72,7 +72,7 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://stellog.tayco.kr"><img src="https://www.tayco.kr/work/stellog.webp" alt="스텔로그" width="100%"></a><br><b>스텔로그</b><br><sub>AI 점성술 리포트 · 마음케어 일기 · 13개 언어</sub><br>2026년 10월 글로벌 출시. 모델 8개를 시험해 리포트 1건 비용을 $0.36에서 $0.28로 낮추고 품질 점수를 4.4에서 7.0으로 올렸습니다.<br><sub><a href="https://stellog.tayco.kr">서비스 보기</a></sub></td>
+<td width="33%" valign="top"><a href="https://stellog.tayco.kr"><img src="https://www.tayco.kr/work/stellog.webp" alt="스텔로그" width="100%"></a><br><b>스텔로그</b><br><sub>AI 점성술 리포트 · 마음케어 일기 · 13개 언어</sub><br>2026년 10월 글로벌 출시. 리포트 생성 모델을 블라인드로 비교해 바꾼 뒤, 품질 점수를 5.5에서 7.3으로 올리고 리포트 1건 비용을 18~26% 낮췄습니다.<br><sub><a href="https://stellog.tayco.kr">서비스 보기</a></sub></td>
 <td width="33%" valign="top"><a href="https://chingu.tayco.kr/"><img src="https://www.tayco.kr/work/chingu.webp" alt="CHINGU" width="100%"></a><br><b>CHINGU</b><br><sub>여행 컨시어지 · 5개 언어</sub><br>한국을 찾는 외국인 여행자를 위한 식당 전화 예약과, 정리된 자료로 답하는 채팅 도우미.<br><sub><a href="https://chingu.tayco.kr/">서비스 보기</a></sub></td>
 <td width="33%" valign="top"><a href="https://daycine.web.app"><img src="https://www.tayco.kr/work/daycine.webp" alt="DayCine" width="100%"></a><br><b>DayCine</b><br><sub>AI 숏폼 영상 · 웹</sub><br>사진과 영상을 올리면 AI가 베스트 컷을 골라 자막과 음악을 입힌 1분 숏폼으로 만듭니다.<br><sub><a href="https://daycine.web.app">서비스 보기</a></sub></td>
 </tr>
